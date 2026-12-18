@@ -9,6 +9,6 @@ Diagram of testing case
 graph LR;
     A([MikroTik-XX])<-->B([8Gb FC]);
     B([8Gb FC])<-->|25M LC/LC fiber cable|C([8Gb FC]);
-    C([8Gb FC])<-->D([Intel X520 + Test bench]);
+    C([8Gb FC])<-->D([Intel X520 <br> Test bench]);
 ```
 
