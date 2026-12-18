@@ -15,7 +15,7 @@ graph LR;
 ```
 
 ## Possible solutions - Untested :
-- First possible solution -> Cutting of the IC2 pins (pin 4 and 5) inside the transceiver and adding bare I2C 256bytes eeprom with ability to set the address to 0x50. With that you would be able to flash edit Module identification data so it can work in most of switches and gets initialized as 10GbE transceiver. (possibility to 5GbE or 2.5GbE) Disadvantage of this approach is losing the ability to read diagnostic data on 0x51 (not sure if the transceiver even when the 0x51 doesn't reply
+- First possible solution -> Cutting of the IC2 pins (pin 4 and 5) inside the transceiver and adding bare I2C 256bytes eeprom with ability to set the address to 0x50. With that you would be able to flash edit Module identification data so it can work in most of switches and gets initialized as 10GbE transceiver. (possibility to 5GbE or 2.5GbE) Disadvantage of this approach is losing the ability to read diagnostic data on 0x51 (not sure if the transceiver initiates when the 0x51 doesn't reply)
 
 - Second possible solution -> more cleaner and possible fully working is to create SFP+ middle man? A board with simple MCU that sits between switch and the transceiver. Passes throw all 0x51 communication while emulates the 256bytes with the correct parameters while telling the switch its 10Gbe transceiver. I believe this could be implemented in such a way that the MCU reads the transceivers eeprom and just substitutes the necessary parts while passes throw not deciding parameters. With that a plug and play device would be possible.
 
