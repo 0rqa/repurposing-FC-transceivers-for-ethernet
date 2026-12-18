@@ -7,8 +7,8 @@ Diagram of testing case
 
 ```mermaid
 graph LR;
-    A([MikroTik-XX])<-->B([8Gb FC]);
-    B([8Gb FC])<-->|25M LC/LC fiber cable|C([8Gb FC]);
-    C([8Gb FC])<-->D([Intel X520 <br> Test bench]);
+    A([MikroTik-XX])<-->B([8Gb FC-XX]);
+    B([8Gb FC-XX])<-->|25M LC/LC fiber cable|C([8Gb FC]);
+    C([8Gb FC-XX])<-->D([Intel X520 <br> Test bench]);
 ```
 
