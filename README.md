@@ -4,10 +4,11 @@ The concept is possible. I was able to get full 10Gbe trow put over 8Gb FC trans
 
 
 Diagram of testing case
+
 ```mermaid
 graph LR;
-    MikroTik-XX([Database])---8Gb FC([Rectangle]);
-    8Gb FC([Rectangle])---|25M LC/LC fiber cable|8Gb FC([Rectangle]);
-    8Gb FC([Rectangle])---Intel X520 + Test bench([Database]);
+    A(MikroTik-XX)---B(8Gb FC);
+    B([8Gb FC])---|25M LC/LC fiber cable|C([8Gb FC]);
+    C([Gb FC])---D([Intel X520 + Test bench]);
 ```
 
